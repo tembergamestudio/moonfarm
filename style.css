@@ -101,3 +101,10 @@ body.home .links.legal a { display: inline; padding: 0; margin: 0; background: n
 .jt-close { padding: 6px 16px; border-radius: 999px; border: 1.5px solid var(--line); background: transparent; color: var(--fg); font: inherit; font-size: 14px; cursor: pointer; }
 .jt-btn:focus-visible, .jt-close:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 @media (prefers-color-scheme: dark) { .jointest li::before, .jt-btn { color: #1d1913; } }
+
+/* "play early" notice under the store badges (2026-12-04) */
+.early { max-width: 640px; margin: 18px auto 0; padding: 14px 20px; background: var(--card); border: 2px solid var(--accent); border-radius: 16px; text-align: center; }
+.early[hidden] { display: none; }
+.early h3 { margin: 0 0 6px; font-size: 19px; }
+.early p { margin: 0; font-size: 15px; }
+.early .early-note { margin-top: 8px; color: var(--muted); font-size: 13px; }
