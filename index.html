@@ -421,9 +421,9 @@
 <!-- i18n:script -->
 <script>
 // Store links. Leave '' until the app is live in that store: the badge then shows "Coming soon".
-var STORE_LINKS = { apple: 'https://apps.apple.com/app/id6823825204', google: '' };
-// Android is in Google Play closed testing: the Google Play badge opens the "how to join" card. Set false once the app is public.
-var TEST_CARD = true;
+var STORE_LINKS = { apple: 'https://apps.apple.com/app/id6823825204', google: 'https://play.google.com/store/apps/details?id=com.tember.moonfarm' };
+// Public on Google Play since 2026-12-23: the badge links to the store. TEST_CARD = true would reopen the closed-test card (only when the google link is '').
+var TEST_CARD = false;
 // iPhone/iPad/Mac play early through the TestFlight public link: the App Store badge opens that card. Set false once the app is on the App Store.
 var IOS_TEST_CARD = false;
 (function () {
